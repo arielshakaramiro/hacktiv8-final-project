@@ -1,0 +1,19 @@
+{
+  "name": "gemini-chatbot-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Chatbot berbasis Gemini AI - Hacktiv8 Final Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "puppeteer": "^25.1.0"
+  }
+}

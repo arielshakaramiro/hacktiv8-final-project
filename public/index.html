@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GemBot — Defense Intelligence Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="bg-grid"    aria-hidden="true"></div>
+  <div class="bg-scan"    aria-hidden="true"></div>
+  <div class="bg-vignette"aria-hidden="true"></div>
+
+  <div class="shell">
+
+    <!-- ── HUD Header ─────────────────────────────────────── -->
+    <header class="hud-header">
+      <div class="hud-left">
+        <div class="logo">
+          <span class="logo-bracket">[</span>
+          GEM<span class="logo-accent">BOT</span>
+          <span class="logo-bracket">]</span>
+        </div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          COMMS ESTABLISHED
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="hud-stat">
+          <span class="hud-tag">DOMAIN</span>
+          <span class="hud-val">PERTAHANAN & MILITER</span>
+        </div>
+        <div class="hud-divider"></div>
+        <div class="hud-stat">
+          <span class="hud-tag">MSG</span>
+          <span class="hud-val" id="msg-counter">000</span>
+        </div>
+        <button class="clear-btn" id="clear-btn" title="Clear session">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="3 6 5 6 21 6"/>
+            <path d="M19 6l-1 14H6L5 6"/>
+            <path d="M9 6V4h6v2"/>
+          </svg>
+          CLR
+        </button>
+      </div>
+    </header>
+
+    <!-- ── Chat Area ──────────────────────────────────────── -->
+    <main class="chat-area">
+      <div class="chat-box" id="chat-box">
+
+        <div class="welcome" id="welcome">
+          <div class="welcome-glyph">◈</div>
+          <div class="welcome-title">SYSTEM ONLINE</div>
+          <div class="welcome-sub">DEFENSE INTELLIGENCE ASSISTANT — AWAITING OPERATOR INPUT</div>
+
+          <div class="welcome-chips">
+            <button class="chip" data-prompt="Jelaskan doktrin pertahanan Indonesia dan konsep Sistem Pertahanan Rakyat Semesta (Sishankamrata) secara komprehensif.">
+              SITREP: DOKTRIN TNI
+            </button>
+            <button class="chip" data-prompt="Apa itu Alutsista? Sebutkan dan jelaskan alutsista utama TNI Angkatan Darat, Laut, dan Udara yang dimiliki saat ini.">
+              QUERY: ALUTSISTA TNI
+            </button>
+            <button class="chip" data-prompt="Jelaskan struktur organisasi TNI secara lengkap, mulai dari Panglima TNI hingga satuan terkecil di ketiga matra.">
+              ORBAT: STRUKTUR TNI
+            </button>
+            <button class="chip" data-prompt="Analisis ancaman keamanan nasional Indonesia saat ini, meliputi ancaman konvensional, non-konvensional, dan siber.">
+              INTEL: ANCAMAN NASIONAL
+            </button>
+            <button class="chip" data-prompt="Jelaskan Hukum Humaniter Internasional (HHI) dan Konvensi Jenewa beserta implikasinya dalam operasi militer modern.">
+              QUERY: HHI & KONVENSI JENEWA
+            </button>
+            <button class="chip" data-prompt="Bagaimana posisi geopolitik Indonesia di kawasan Indo-Pasifik dan bagaimana strategi pertahanan Indonesia merespons dinamika tersebut?">
+              SITREP: GEOPOLITIK INDO-PASIFIK
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- ── Transmit Zone ───────────────────────────────────── -->
+    <footer class="transmit-zone">
+      <form id="chat-form" class="transmit-form">
+        <div class="input-wrapper" id="input-wrapper">
+          <span class="input-prefix" aria-hidden="true">&gt;_</span>
+          <textarea
+            id="user-input"
+            class="user-input"
+            placeholder="Masukkan query pertahanan atau militer..."
+            rows="1"
+            autocomplete="off"
+            maxlength="2000"
+          ></textarea>
+        </div>
+        <button type="submit" class="transmit-btn" id="send-btn">
+          TRANSMIT
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+      </form>
+      <div class="transmit-meta">
+        <span>SHIFT+ENTER baris baru &nbsp;·&nbsp; ENTER kirim</span>
+        <span>AES-256 ENCRYPTED · GEMINI-2.0-FLASH · DOMAIN: DEFENSE</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
