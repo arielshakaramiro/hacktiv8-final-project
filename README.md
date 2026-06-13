@@ -1,5 +1,7 @@
 # GemBot — Defense Intelligence Assistant
 
+![GitHub Repo](https://img.shields.io/badge/GitHub-Public-brightgreen?logo=github) [![Live Demo](https://img.shields.io/badge/Live%20Demo-Railway-6366f1?logo=railway)](https://hacktiv8-final-project-production-4434.up.railway.app)
+
 Chatbot militer edukatif berbasis kecerdasan buatan yang dibangun menggunakan Google Gemini AI. **GemBot** berperan sebagai Asisten Analisis Pertahanan dan Kemiliteran Republik Indonesia — menjawab pertanyaan seputar doktrin TNI, alutsista, geopolitik, dan hukum humaniter internasional dalam Bahasa Indonesia formal militer. Mendukung percakapan multi-turn sehingga AI dapat mengingat konteks dari pesan-pesan sebelumnya.
 
 ---
